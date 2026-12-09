@@ -1,0 +1,50 @@
+{
+  "scheduled_at": "2026-12-09T21:00:00+03:00",
+  "posts": [
+    {
+      "networks": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "youtube",
+        "threads"
+      ],
+      "media": [
+        "videolar/2026-12-09.mp4"
+      ],
+      "content": "Yılbaşına 23 gün. 🎄 Müşterin sitende hediye arıyor ama ne alacağını bilmiyor.\n\nSonra ne yapar? A) Rastgele bir şey alır B) Sekmeyi kapatır\n\nÇoğu zaman cevap B: yanlış hediye almaktan korkar, sepet boş kalır.\n\nSitende hediye kartı olsaydı seçimi hediyeyi alan yapardı. Sen satışı alırsın, kartı alan da harcamak için senin sitene gelir.\n\nKararsız müşteri kaçmasın. Hediye kartı alsın.\n\nSen A mı dedin, B mi? Yoruma yaz 👇\nKendi web siten + pazaryerlerin tek panelde. 14 gün ücretsiz dene, kredi kartı gerekmez: dashtock.com\n\n(Videodaki veriler örnektir.)\n\n#dashtock #eticaret #eticaretsitesi #yilbasi #hediyekarti #yilbasihediyesi #satici #pazaryeri",
+      "texts": {
+        "youtube": "Yılbaşına 23 gün: kararsız müşteri ne yapar? #shorts\n\nMüşterin sitende hediye arıyor ama ne alacağını bilmiyor: rastgele mi alır, sekmeyi mi kapatır? Dashtock ile kendi web sitende hediye kartı sat; seçimi hediyeyi alan yapsın, kartı harcamak için de senin sitene gelsin. Kendi web siten + pazaryerlerin tek panelde.\nKararsız müşteri kaçmasın. Hediye kartı alsın.\n14 gün ücretsiz dene, kredi kartı gerekmez: https://dashtock.com\n(Videodaki veriler örnektir.)\n#dashtock #eticaret #yilbasi #hediyekarti #eticaretsitesi",
+        "tiktok": "Yılbaşına 23 gün. Müşterin ne alacağını bilmiyor. Sence ne yapar, A mı B mi? Yoruma yaz 👇 #dashtock #eticaret #yilbasi #hediyekarti #eticaretsitesi #satici",
+        "threads": "Yılbaşına 23 gün. Müşterin sitende hediye arıyor ama ne alacağını bilmiyor. Rastgele mi alır, sekmeyi mi kapatır? Genelde kapatır. Sitende hediye kartı olsa seçimi hediyeyi alan yapar, kartı harcamak için de senin sitene gelir. Kararsız müşteri kaçmasın, hediye kartı alsın. dashtock.com"
+      },
+      "notes": "Konu: kendi web sitesi (Web + Mağaza) + hediye kartı; yılbaşı kancası (1 Ocak 2027'ye 23 gün). Kanca: 'Yılbaşına 23 gün. Müşterin hediye arıyor. Ne alacağını bilmiyor.' Arayüz çizim, tutarlar ÖRNEK. Kapak 1000 ms. Seslendirme yapay zekâ (ElevenLabs).",
+      "voiceover": [
+        {
+          "at": 0.3,
+          "text": "Yılbaşına yirmi üç gün var. Müşterin sitende hediye arıyor ama ne alacağını bilmiyor."
+        },
+        {
+          "at": 6.2,
+          "text": "Sonra ne yapar? Rastgele bir şey mi alır, sekmeyi mi kapatır? Üç saniyen var."
+        },
+        {
+          "at": 12.0,
+          "text": "Kapatır. Yanlış hediye almaktan korkar, sepet boş kalır."
+        },
+        {
+          "at": 15.6,
+          "text": "Sitende hediye kartı olsa, seçimi hediyeyi alan yapar. Kartı harcamak için de senin sitene gelir."
+        },
+        {
+          "at": 22.4,
+          "text": "Kararsız müşteri kaçmasın. Hediye kartı alsın."
+        },
+        {
+          "at": 25.4,
+          "text": "Kendi web siten ve pazaryerlerin tek panelde. Deştok nokta kom."
+        }
+      ]
+    }
+  ]
+}
